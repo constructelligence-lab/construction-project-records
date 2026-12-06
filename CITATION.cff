@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use or adapt this work, please cite it as below.
+type: software
+title: "Construction project records"
+abstract: "Open schemas, templates and a checker for construction project records: RFIs, submittals, change events, daily reports and punch lists."
+authors:
+  - name: Constructelligence
+    website: https://constructelligence.co
+repository-code: https://github.com/constructelligence-lab/construction-project-records
+url: https://constructelligence.co
+license: MIT
+date-released: 2026-11-25
+keywords:
+  - "construction"
+  - "rfi"
+  - "submittals"
+  - "change events"
+  - "daily reports"
+  - "punch list"
